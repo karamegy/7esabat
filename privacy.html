@@ -3,32 +3,84 @@
 <head>
   <meta name="google-adsense-account" content="ca-pub-6651309355082807">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>سياسة الخصوصية - GITI Enterprise ERP & Tech</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  
+  <!-- Title & SEO -->
+  <title>سياسة الخصوصية وحماية البيانات | منظومة GITI التقنية (karam.apk)</title>
+  <meta name="description" content="سياسة الخصوصية الرسمية وشروط حماية البيانات لتطبيقات منظومة GITI التقنية للمطور كرم حمدي عبدالعظيم محمود عجاج (karam.apk) على Google Play والمنصات السحابية.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="كرم حمدي عبدالعظيم محمود عجاج - GITI Enterprise Tech (karam.apk)">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="سياسة الخصوصية وحماية البيانات | منظومة GITI التقنية">
+  <meta property="og:description" content="التزامنا بحماية خصوصية المستخدمين وعزل البيانات عبر Google Cloud & Firebase UID لجميع تطبيقات منظومة GITI على Google Play.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_EG">
+
+  <!-- Schema.org Structured Data for Google Play & Search Bots -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "سياسة الخصوصية - منظومة GITI التقنية",
+    "description": "وثيقة سياسة الخصوصية وحماية البيانات الخاصة بتطبيقات منظومة GITI التقنية للمطور كرم حمدي عبدالعظيم محمود عجاج (karam.apk).",
+    "inLanguage": "ar-EG",
+    "dateModified": "2026-11-30",
+    "publisher": {
+      "@type": "Organization",
+      "name": "منظومة GITI التقنية - GITI Enterprise Tech",
+      "founder": {
+        "@type": "Person",
+        "name": "كرم حمدي عبدالعظيم محمود عجاج",
+        "alternateName": ["كرم عجاج", "karam.apk"]
+      }
+    }
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
   <style>
     /* الثيم الافتراضي (فاتح / أبيض) */
     :root {
       --bg-color: #f0f4f8;
       --card-bg: #ffffff;
-      --text-main: #1f2937;
-      --text-sub: #4b5563;
+      --sub-card-bg: #f8fafc;
+      --text-main: #0f172a;
+      --text-sub: #475569;
       --accent: #0284c7;
-      --border: #e5e7eb;
+      --accent-dark: #0b2238;
+      --gold: #d97706;
+      --emerald: #059669;
+      --border: #e2e8f0;
       --shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
     }
 
-    /* الثيم الداكن (يتم تفعيله عند تغيير ثيم التطبيق) */
+    /* الثيم الداكن */
     body.dark-theme {
       --bg-color: #090d16;
       --card-bg: #111827;
+      --sub-card-bg: #1e293b;
       --text-main: #f3f4f6;
       --text-sub: #9ca3af;
-      --accent: #3b82f6;
+      --accent: #38bdf8;
+      --accent-dark: #f8fafc;
+      --gold: #fbbf24;
+      --emerald: #34d399;
       --border: #1f2937;
       --shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -36,14 +88,14 @@
       background-color: var(--bg-color);
       color: var(--text-main);
       margin: 0;
-      padding: 20px;
-      line-height: 1.8;
+      padding: 16px;
+      line-height: 1.85;
       transition: background-color 0.3s, color 0.3s;
     }
     
     .nav-bar {
-      max-width: 800px;
-      margin: 10px auto 0;
+      max-width: 860px;
+      margin: 6px auto 0;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -62,50 +114,83 @@
       background: var(--card-bg);
       color: var(--text-main);
       border: 1px solid var(--border);
-      padding: 8px 16px;
+      padding: 8px 15px;
       border-radius: 8px;
       cursor: pointer;
       font-family: inherit;
-      font-size: 0.9rem;
-      font-weight: 600;
+      font-size: 0.88rem;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 6px;
       box-shadow: 0 2px 5px rgba(0,0,0,0.05);
       text-decoration: none;
-      transition: background 0.2s;
+      transition: all 0.2s ease;
     }
     
     .back-btn:hover {
-      background: rgba(99, 102, 241, 0.1);
+      border-color: var(--accent);
       color: var(--accent);
+      transform: translateY(-1px);
       text-decoration: none;
     }
 
     .container {
-      max-width: 800px;
+      max-width: 860px;
       margin: 15px auto 40px;
       background: var(--card-bg);
       border: 1px solid var(--border);
+      border-top: 5px solid var(--accent);
       border-radius: 16px;
-      padding: 30px;
+      padding: 28px;
       box-shadow: var(--shadow);
       transition: background-color 0.3s, border-color 0.3s;
     }
 
-    h1 {
+    .header-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge-update {
+      background: rgba(5, 150, 105, 0.12);
+      color: var(--emerald);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .badge-dev {
+      background: rgba(2, 132, 199, 0.12);
       color: var(--accent);
-      font-size: 1.8rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      color: var(--accent-dark);
+      font-size: 1.65rem;
+      font-weight: 800;
       border-bottom: 2px solid var(--border);
-      padding-bottom: 12px;
-      margin-bottom: 20px;
+      padding-bottom: 14px;
+      margin: 0 0 18px 0;
     }
 
     h2 {
       color: var(--accent);
-      font-size: 1.2rem;
-      margin-top: 24px;
-      margin-bottom: 8px;
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      padding-right: 10px;
+      border-right: 4px solid var(--accent);
     }
 
     p, li {
@@ -113,13 +198,95 @@
       font-size: 0.95rem;
     }
 
+    strong {
+      color: var(--text-main);
+    }
+
     ul {
-      padding-right: 20px;
+      padding-right: 22px;
+      margin-top: 6px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .apps-box {
+      background: var(--sub-card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+
+    .apps-box-title {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .apps-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .app-pill {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+
+    .toc-box {
+      background: var(--sub-card-bg);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .toc-links a {
+      font-size: 0.84rem;
+      font-weight: 700;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .highlight-box {
+      background: rgba(2, 132, 199, 0.08);
+      border-right: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+
+    .contact-card {
+      background: var(--sub-card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 14px;
     }
 
     a {
       color: var(--accent);
       text-decoration: none;
+      font-weight: 600;
     }
 
     a:hover {
@@ -127,12 +294,21 @@
     }
 
     .footer {
-      margin-top: 30px;
-      padding-top: 15px;
+      margin-top: 32px;
+      padding-top: 18px;
       border-top: 1px dashed var(--border);
       text-align: center;
       font-size: 0.85rem;
       color: var(--text-sub);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px 16px;
+      }
+      h1 {
+        font-size: 1.4rem;
+      }
     }
   </style>
 </head>
@@ -142,42 +318,112 @@
     <button class="back-btn" onclick="goToApp()">➔ العودة للتطبيق</button>
     
     <div class="nav-buttons-group">
-      <!-- زر الانتقال إلى مشروع المدونة الرئيسي -->
-      <a href="https://karamegy.github.io/" class="back-btn" target="_blank">🌐 زيارة المدونة التقنية</a>
+      <button class="back-btn" id="theme-toggle-btn" onclick="toggleManualTheme()" aria-label="تبديل المظهر">🌓 المظهر</button>
+      <a href="https://karamegy.github.io/" class="back-btn" target="_blank" rel="noopener noreferrer">🌐 بوابة منظومة GITI</a>
     </div>
   </div>
 
   <div class="container">
-    <h1>🔒 سياسة الخصوصية (Privacy Policy)</h1>
-    <p>تاريخ آخر تحديث: 17 سبتمبر 2026</p>
+    <div class="header-meta">
+      <span class="badge-update">📅 آخر تحديث: 30 نوفمبر 2026</span>
+      <span class="badge-dev">🛡️ مطور معتمد: karam.apk</span>
+    </div>
 
-    <p>مرحباً بك في منصة <strong>GITI Tech & ERP</strong>. نحن نلتزم بحماية خصوصية بياناتك التجارية والشخصية والتأكد من أمانها التام وفقاً لأعلى معايير الحماية والأمان الرقمي.</p>
+    <h1>🔒 سياسة الخصوصية وشروط حماية البيانات</h1>
 
-    <h2>1. البيانات التي نجمعها وكيفية استخدامها</h2>
+    <p>
+      مرحباً بك في <strong>منظومة GITI التقنية (GITI Enterprise Tech &amp; Software Solutions)</strong>، التي أسسها ويطورها المهندس <strong>كرم حمدي عبدالعظيم محمود عجاج</strong> (حساب المطور الرسمي على متجر Google Play: <strong>karam.apk</strong>). نلتزم بحماية خصوصية بياناتك التجارية والشخصية وتأمينها وفقاً لأعلى معايير الأمان الرقمي وسياسات متجر Google Play.
+    </p>
+
+    <!-- نطاق التطبيقات المشمولة -->
+    <div class="apps-box">
+      <span class="apps-box-title">📱 التطبيقات والمنصات الخاضعة لسياسة الخصوصية هذه:</span>
+      <div class="apps-pills">
+        <span class="app-pill">📊 GITI - الفواتير والحسابات (GITI ERP)</span>
+        <span class="app-pill">🖨️ PR3 Studio Pro للطباعة الحرارية</span>
+        <span class="app-pill">🛡️ أيبكس شيلد إيه آي (Apex Shield AI)</span>
+        <span class="app-pill">💼 EIDCO Business OS</span>
+        <span class="app-pill">🚚 منصة نقلة (Na2la)</span>
+        <span class="app-pill">🌾 منصة العمدة للأعلاف والحبوب</span>
+        <span class="app-pill">🎮 مكتبة ألعاب السيما والفضاء</span>
+      </div>
+    </div>
+
+    <!-- فهرس سريع -->
+    <div class="toc-box">
+      <strong style="font-size: 0.88rem;">📑 الانتقال السريع إلى البنود:</strong>
+      <div class="toc-links">
+        <a href="#sec-data">1. البيانات التي نجمعها</a>
+        <a href="#sec-security">2. التشفير وعزل UID</a>
+        <a href="#sec-permissions">3. أذونات الجهاز</a>
+        <a href="#sec-thirdparty">4. خدمات الطرف الثالث</a>
+        <a href="#sec-deletion">5. حذف الحساب والبيانات</a>
+        <a href="#sec-children">6. خصوصية الأطفال</a>
+        <a href="#sec-contact">7. التواصل والدعم</a>
+      </div>
+    </div>
+
+    <h2 id="sec-data">1. البيانات التي نجمعها وكيفية استخدامها</h2>
+    <p>نجمع الحد الأدنى من البيانات اللازمة لتشغيل التطبيقات بكفاءة وتقديم الخدمات السحابية للمستخدمين:</p>
     <ul>
-      <li><strong>بيانات الحساب الشخصي:</strong> نجمع البريد الإلكتروني واسم النشاط التجاري عند التسجيل لإنشاء وتفعيل الرخصة السحابية وتأمين الدخول عبر خدمات Firebase Authentication و Google Sign-In.</li>
-      <li><strong>بيانات النشاط الحسابي والمخزن:</strong> الفواتير، بيانات العملاء، سجلات المصروفات، والمنتجات المخزنة يتم رفعها وتخزينها سحابياً على خوادم مشفرة (Google Firebase Cloud Firestore) لتسهيل المزامنة الفورية بين أجهزتك.</li>
+      <li><strong>بيانات الحساب والمصادقة:</strong> عند تسجيل الدخول اختيارياً عبر خدمة <strong>Google Sign-In / Firebase Authentication</strong>، يتم جمع البريد الإلكتروني، الاسم المعروض، وصورة الملف الشخصي لربط رخصة الاستخدام السحابية بحسابك وتمكين المزامنة بين أجهزتك.</li>
+      <li><strong>بيانات النشاط التجاري والمحاسبي:</strong> الفواتير، الأصناف، المخزون، وسجلات العملاء والموردين التي تدخلها داخل تطبيقات الأعمال (مثل <strong>GITI ERP</strong> و<strong>EIDCO</strong>) تظل ملكاً خالصاً لك، وتُستخدم فقط لعرض تقاريرك ومزامنتها على حسابك الخاص.</li>
+      <li><strong>بيانات الأداء والأعطال:</strong> قد تُجمع بيانات تقنية مجهولة الهوية (مثل نوع الجهاز وإصدار نظام أندرويد وسجلات الأعطال) لتحسين استقرار التطبيقات وسرعة استجابتها.</li>
     </ul>
 
-    <h2>2. خدمات الطرف الثالث (Third-Party Services)</h2>
-    <p>يستخدم الموقع والتطبيقات خدمات موثوقة من شركة Google لتشغيل النظام والإعلانات:</p>
+    <h2 id="sec-security">2. معمارية الأمان وعزل البيانات (Google Cloud &amp; Firebase UID)</h2>
+    <div class="highlight-box">
+      <p style="margin: 0;">
+        تعتمد كافة تطبيقات منظومة GITI على البنية السحابية المؤمنة لشركة <strong>Google Cloud و Firebase</strong> مع تطبيق قواعد أمان صارمة (<strong>Firebase Security Rules</strong>) تربط كل سجل بيانات بالمعرف الفريد المشفر للمستخدم (<code>request.auth.uid</code>). يضمن هذا العزل التام عدم قدرة أي مستخدم أو طرف خارجي على الاطلاع على سجلاتك أو فواتيرك.
+      </p>
+    </div>
     <ul>
-      <li><strong>Google Firebase:</strong> لتأمين الحسابات وقواعد البيانات السحابية.</li>
-      <li><strong>Google AdSense / AdMob:</strong> لعرض الإعلانات التجارية المخصصة وفقاً لإرشادات حماية الخصوصية الرقمية.</li>
+      <li>تُشفَّر جميع البيانات أثناء النقل بين جهازك والخوادم السحابية عبر بروتوكول <strong>HTTPS / TLS</strong>، كما تُشفَّر أثناء التخزين السحابي.</li>
+      <li><strong>العمل بدون إنترنت (Offline-First):</strong> تُحفظ بياناتك محلياً على جهازك باستخدام تقنيات <code>IndexedDB</code> و<code>LocalStorage</code> لضمان استمرار العمل دون انقطاع الإنترنت، وتتم المزامنة السحابية تلقائياً فور توفر الاتصال.</li>
+      <li>نحن لا نبيع أو نؤجر أو نتاجر ببياناتك الشخصية أو التجارية مع أي طرف ثالث تحت أي ظرف.</li>
     </ul>
 
-    <h2>3. الأذونات المطلوبة والتخزين المحلي</h2>
-    <p>يستخدم التطبيق التخزين المحلي (IndexedDB & LocalStorage) للعمل بكفاءة في حالة عدم توفر الاتصال بالإنترنت (Offline Mode)، بالإضافة إلى إذن حفظ الصور لتمكينك من تحميل وتنزيل الفواتير وكشوف الحسابات كصور على جهازك.</p>
+    <h2 id="sec-permissions">3. أذونات الجهاز المطلوبة (Device Permissions)</h2>
+    <p>تطلب تطبيقاتنا الأذونات الضرورية فقط لتنفيذ الوظيفة التي يطلبها المستخدم مباشرة:</p>
+    <ul>
+      <li><strong>إذن البلوتوث (Bluetooth Connect &amp; Scan) والموقع الجغرافي المرتبط بالبلوتوث:</strong> يُستخدم حصرياً في تطبيق <strong>PR3 Studio Pro</strong> لاكتشاف الطابعات الحرارية المحمولة (مثل Intermec PR3 و PR2) والاتصال بها لطباعة الإيصالات والفواتير. لا يتم تتبع أو تخزين موقعك الجغرافي.</li>
+      <li><strong>إذن التخزين والملفات (Storage / Media):</strong> يُستخدم عند ضغطك على زر تصدير أو حفظ الفاتورة بصيغة <strong>PDF</strong> أو كصورة (A5 أو إيصال حراري) لحفظها في ذاكرة هاتفك أو مشاركتها.</li>
+      <li><strong>خدمة الشبكة الافتراضية (Android VpnService):</strong> تُستخدم حصرياً في تطبيق <strong>أيبكس شيلد إيه آي (Apex Shield AI)</strong> لإنشاء نفق اتصال مشفر لحماية خصوصية الشبكة وبيانات التصفح، دون تسجيل أو تخزين سجل المواقع التي تزورها.</li>
+      <li><strong>الكاميرا والميكروفون (اختياري):</strong> يُطلبان فقط عند استخدام ميزة مسح الباركود أو الإدخال الصوتي داخل التطبيقات الداعمة لذلك.</li>
+    </ul>
 
-    <h2>4. طلب حذف الحساب والبيانات (Data Deletion)</h2>
-    <p>يحق لك طلب حذف حسابك وكافة البيانات الخاصة بنشاطك التجاري المخزنة على خوادمنا في أي وقت. للقيام بذلك، يرجى التواصل المباشر مع مدير النظام عبر البريد الإلكتروني:</p>
-    <p><a href="mailto:eelkady188@gmail.com">eelkady188@gmail.com</a></p>
+    <h2 id="sec-thirdparty">4. خدمات الطرف الثالث والإعلانات</h2>
+    <p>تتكامل منصاتنا وتطبيقاتنا مع خدمات موثوقة تخضع لسياسات الخصوصية الخاصة بشركاتها:</p>
+    <ul>
+      <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> لإدارة تسجيل الدخول الآمن وقواعد البيانات السحابية. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Firebase</a>)</li>
+      <li><strong>Google Play Services:</strong> لتوزيع التحديثات والتحقق من التراخيص على أجهزة أندرويد.</li>
+      <li><strong>Google AdSense و Google AdMob:</strong> لعرض إعلانات غير متطفلة لدعم استمرارية التطبيقات المجانية. قد تستخدم Google ملفات تعريف الارتباط (Cookies) أو معرف الإعلانات (Advertising ID) لعرض إعلانات ملائمة. يمكنك التحكم في تفضيلات الإعلانات أو إيقاف الإعلانات المخصصة عبر <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">إعدادات إعلانات Google</a>.</li>
+    </ul>
 
-    <h2>5. التواصل والدعم الفني</h2>
-    <p>لأي استفسارات أو ملاحظات بخصوص سياسة الخصوصية أو حماية البيانات، يمكنك التواصل معنا مباشرة عبر البريد الإلكتروني: <strong>eelkady188@gmail.com</strong> أو عبر الهاتف/واتساب: <strong>+201114099799</strong></p>
+    <h2 id="sec-deletion">5. حقوق المستخدم وطلب حذف الحساب والبيانات (Data Deletion Policy)</h2>
+    <p>نمنحك السيطرة الكاملة على بياناتك وفقاً لمتطلبات حماية البيانات وسياسات Google Play:</p>
+    <ul>
+      <li><strong>الحذف المحلي الفوري:</strong> يمكنك مسح كافة البيانات المخزنة محلياً على هاتفك في أي وقت عبر مسح بيانات التطبيق من إعدادات الجهاز أو تسجيل الخروج.</li>
+      <li><strong>طلب حذف الحساب والبيانات السحابية نهائياً:</strong> لحذف حسابك وجميع الفواتير والسجلات المرتبطة بمعرفك (UID) من قواعد بيانات Firebase Cloud نهائياً، يرجى إرسال طلب من بريدك الإلكتروني المسجل إلى البريد الرسمي الموضح أدناه مع كتابة <em>"طلب حذف الحساب والبيانات"</em>، وسيتم تنفيذ الحذف النهائي وتأكيده خلال مدة أقصاها <strong>7 أيام عمل</strong>.</li>
+    </ul>
+
+    <h2 id="sec-children">6. خصوصية الأطفال (Children's Privacy)</h2>
+    <p>
+      تلتزم تطبيقات منظومة GITI بتصنيفات الأعمار المعتمدة على متجر Google Play، وهي موجهة بشكل أساسي لأصحاب الأعمال والمستخدمين العامين، ولا تقوم بجمع أي بيانات شخصية عن قصد من الأطفال دون سن 13 عاماً. في حال تبين لنا تقديم طفل لبيانات شخصية دون موافقة ولي الأمر، سنقوم بحذفها فوراً عند إخطارنا.
+    </p>
+
+    <h2 id="sec-contact">7. التواصل والدعم الفني</h2>
+    <p>إذا كانت لديك أي استفسارات حول سياسة الخصوصية أو طلبات حذف البيانات أو الدعم الفني لتطبيقات منظومة GITI، يسعدنا تواصلك معنا:</p>
+    <div class="contact-card">
+      <p style="margin: 4px 0;"><strong>المطور المسؤول:</strong> كرم حمدي عبدالعظيم محمود عجاج (karam.apk)</p>
+      <p style="margin: 4px 0;"><strong>الكيان التقني:</strong> منظومة GITI التقنية — شبرامنت، الجيزة، جمهورية مصر العربية</p>
+      <p style="margin: 4px 0;"><strong>البريد الإلكتروني الرسمي للدعم وحذف البيانات:</strong> <a href="mailto:eelkady188@gmail.com">eelkady188@gmail.com</a></p>
+      <p style="margin: 4px 0;"><strong>الهاتف / واتساب الدعم الفني:</strong> <a href="https://wa.me/201114099799" target="_blank" rel="noopener noreferrer" dir="ltr">+201114099799</a></p>
+      <p style="margin: 4px 0;"><strong>البوابة الرسمية:</strong> <a href="https://karamegy.github.io/" target="_blank" rel="noopener noreferrer">https://karamegy.github.io/</a></p>
+    </div>
 
     <div class="footer">
-      &copy; 2026 GITI Enterprise ERP & Tech. جميع الحقوق محفوظة.
+      &copy; 2026–2027 منظومة GITI التقنية (GITI Enterprise Tech — karam.apk). جميع الحقوق محفوظة.
     </div>
   </div>
 
@@ -189,20 +435,35 @@
       const themeParam = urlParams.get('theme');
       const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-      if (themeParam === 'dark' || savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+      if (themeParam === 'dark' || savedTheme === 'dark' || (!savedTheme && !themeParam && prefersDark)) {
         document.body.classList.add('dark-theme');
       } else {
         document.body.classList.remove('dark-theme');
       }
+      updateThemeButtonText();
     }
+
+    function toggleManualTheme() {
+      const isDark = document.body.classList.toggle('dark-theme');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      updateThemeButtonText();
+    }
+
+    function updateThemeButtonText() {
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const isDark = document.body.classList.contains('dark-theme');
+      btn.textContent = isDark ? '☀️ نهاري' : '🌙 ليلي';
+    }
+
     syncTheme();
 
-    // 2. معالجة زر الرجوع لتفادي إغلاق التطبيق
+    // 2. معالجة زر الرجوع لتفادي إغلاق التطبيق أو التعليق في صفحة فارغة
     function goToApp() {
       if (window.history.length > 1 && document.referrer) {
         window.history.back();
       } else {
-        window.location.href = 'index.html'; 
+        window.location.href = 'https://karamegy.github.io/';
       }
     }
 
