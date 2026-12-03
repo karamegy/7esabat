@@ -1,0 +1,62 @@
+name: Build Client APK On-Demand
+
+on:
+  workflow_dispatch:
+    inputs:
+      pkg_id:
+        description: 'Unique Package ID (com.gitierp.app.*)'
+        required: true
+      app_name:
+        description: 'Client App Name'
+        required: true
+      app_color:
+        description: 'Primary Hex Color'
+        required: true
+      domain_url:
+        description: 'Hosted Origin URL'
+        required: true
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Base TWA Template
+        uses: actions/checkout@v4
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Inject Client Identity into Android Project
+        run: |
+          # استبدال المعرف والاسم واللون في ملفات المشروع الأساسية
+          sed -i "s/com.gitierp.template/${{ inputs.pkg_id }}/g" android-twa/build.gradle android-twa/AndroidManifest.xml
+          sed -i "s/GITI_APP_NAME/${{ inputs.app_name }}/g" android-twa/AndroidManifest.xml
+          sed -i "s/#f59e0b/${{ inputs.app_color }}/g" android-twa/AndroidManifest.xml
+
+      - name: Build & Sign Release APK
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > android-twa/release.keystore
+          cd android-twa
+          chmod +x gradlew
+          ./gradlew assembleRelease \
+            -Pandroid.injected.signing.store.file=release.keystore \
+            -Pandroid.injected.signing.store.password=$KEYSTORE_PASS \
+            -Pandroid.injected.signing.key.alias=$KEY_ALIAS \
+            -Pandroid.injected.signing.key.password=$KEYSTORE_PASS
+          cp app/build/outputs/apk/release/app-release.apk ../${{ inputs.pkg_id }}.apk
+
+      - name: Publish Direct Download APK via GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ inputs.pkg_id }}
+          name: "Release ${{ inputs.app_name }} (${{ inputs.pkg_id }})"
+          files: ${{ inputs.pkg_id }}.apk
